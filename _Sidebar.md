@@ -1,4 +1,7 @@
 Useful links:
+
 [[Home]]
-Repo
-My site
+
+[Repo](https://github.com/marleysudbury/swiftui-calculator/)
+
+[My site](https://marleysudbury.github.io)
