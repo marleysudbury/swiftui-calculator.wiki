@@ -1,1 +1,1 @@
-[[Home]]
+[[Go home|Home]] | Project and wiki maintained by [Marley Sudbury](https://github.com/marleysudbury)
